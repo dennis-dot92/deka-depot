@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mein Deka-Depot – Overlay</title>
+<meta property="og:title" content="Mein Deka-Depot – aktuelle Rücknahmepreise">
+<meta property="og:description" content="Vier Deka-Fonds mit aktuellem Rücknahmepreis und Preisdatum.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dennis-dot92.github.io/deka-depot/overlay.html">
+<meta property="og:image" content="https://dennis-dot92.github.io/deka-depot/overlay.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{--green:#004d3d;--red:#c0392b;--muted:#666}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f4f2;color:#111}
+  main{max-width:720px;margin:0 auto;padding:20px 16px 32px}
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+  h1{font-size:28px;margin:0 0 4px}
+  .sub{color:var(--muted);font-size:15px;margin:0}
+  #refresh{background:var(--green);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;cursor:pointer;white-space:nowrap}
+  .card{background:#fff;border-radius:12px;padding:16px 18px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+  .card h2{font-size:19px;margin:0 0 2px}
+  .isin{color:var(--muted);font-size:14px;margin:0 0 8px}
+  .price{font-size:28px;font-weight:700;margin:4px 0}
+  .change{font-size:15px;margin:2px 0}
+  .up{color:#007a33}.down{color:var(--red)}
+  .date{color:var(--muted);font-size:14px;margin:6px 0 0}
+  .date strong{color:#111}
+  footer{color:var(--muted);font-size:14px;line-height:1.5;margin-top:22px}
+  a{color:var(--green);text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Mein Deka-Depot</h1>
+      <p class="sub">Vier Fonds &middot; offizieller<br>Rücknahmepreis</p>
+    </div>
+    <button id="refresh" type="button">Aktualisieren &#x21bb;</button>
+  </header>
+  <div id="cards"><p>JavaScript ist ausgeschaltet &ndash; die Preise werden per Button geladen.</p></div>
+  <footer>Die Kurse werden aus der offiziellen Deka-Fondspreisliste übernommen. Fonds werden nicht fortlaufend wie Aktien gehandelt; angezeigt wird der letzte veröffentlichte Fondspreis samt Vortagesvergleich. Keine Anlageberatung.</footer>
+</main>
+<script>
+function formatPrice(v) { return v == null ? null : Number(String(v).replace(",", ".")).toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function formatChange(v) {
+  if (v == null || v === "") return null;
+  const n = Number(String(v).replace(",", "."));
+  if (Number.isNaN(n)) return null;
+  return { text: (n > 0 ? "+" : "") + n.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " %", cls: n > 0 ? "up" : n < 0 ? "down" : "" };
+}
+function formatDate(iso) {
+  if (!iso) return null;
+  const d = new Date(iso + "T00:00:00");
+  return Number.isNaN(d) ? iso : d.toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+function render(data) {
+  const wrap = document.getElementById("cards");
+  if (!data || !Array.isArray(data.fonds) || !data.fonds.length) { wrap.innerHTML = "<p>Datenquelle nicht erreichbar.</p>"; return; }
+  wrap.innerHTML = data.fonds.map(f => {
+    const price = formatPrice(f.ruecknahmepreis);
+    const change = formatChange(f.veraenderungZumVortagProzent);
+    const date = formatDate(f.preisdatum);
+    return `<article class="card">
+      <h2><a href="${f.url}" target="_blank" rel="noopener">${f.name || f.isin}</a></h2>
+      <p class="isin">${f.isin}${f.wkn ? " &middot; WKN " + f.wkn : ""}</p>
+      ${price ? `<p class="price">${price} ${f.waehrung || "EUR"}</p>` : `<p>Kursdaten derzeit nicht verfügbar.</p>`}
+      ${change ? `<p class="change ${change.cls}">Vortag: ${change.text}</p>` : ""}
+      ${date ? `<p class="date">Stand: <strong>${date}</strong></p>` : ""}
+    </article>`;
+  }).join("");
+}
+async function load() {
+  try {
+    const res = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    render(await res.json());
+  } catch (e) { render(null); }
+}
+document.getElementById("refresh").addEventListener("click", load);
+load();
+</script>
+</body>
+</html>
