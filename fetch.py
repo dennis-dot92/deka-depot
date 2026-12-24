@@ -87,6 +87,12 @@ def main() -> None:
     (ROOT / "data.json").write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    try:
+        from overlay_png import render
+
+        render(data)
+    except Exception as exc:  # noqa: BLE001 - PNG darf den Update nicht blockieren
+        print(f"overlay.png: FEHLER {exc}")
     print(f"{len(fonds)} Fonds -> data.json")
 
 
