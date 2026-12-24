@@ -1,0 +1,35 @@
+name: Fonds täglich aktualisieren
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # alle 30 Minuten; GitHub darf verzögern
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deka-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurse abrufen
+        run: python fetch.py
+      - name: Nur bei Änderung speichern
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "Keine Änderung."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data.json
+            git commit -m "Fonds aktualisieren"
+            git push
+          fi

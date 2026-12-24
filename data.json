@@ -1,0 +1,58 @@
+{
+  "quelle": "deka.de (offizielle hero-API)",
+  "abgerufenAm": "2026-12-24T20:45:30+00:00",
+  "fonds": [
+    {
+      "isin": "LU0703711035",
+      "name": "Deka-ESG Renten CF (A)",
+      "url": "https://www.deka.de/privatkunden/fondsprofil?id=LU0703711035",
+      "wkn": "DK1A48",
+      "waehrung": "EUR",
+      "ruecknahmepreis": "117,77",
+      "ausgabepreis": "120,71",
+      "preisdatum": "2026-12-23",
+      "veraenderungZumVortagAbsolut": "-0,02",
+      "veraenderungZumVortagProzent": "-0,02",
+      "fehlt": false
+    },
+    {
+      "isin": "DE000DK2CFT3",
+      "name": "Deka-BasisAnlage offensiv",
+      "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE000DK2CFT3",
+      "wkn": "DK2CFT",
+      "waehrung": "EUR",
+      "ruecknahmepreis": "295,55",
+      "ausgabepreis": "310,33",
+      "preisdatum": "2026-12-23",
+      "veraenderungZumVortagAbsolut": "0,34",
+      "veraenderungZumVortagProzent": "0,12",
+      "fehlt": false
+    },
+    {
+      "isin": "DE0007483612",
+      "name": "Deka-ImmobilienGlobal",
+      "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE0007483612",
+      "wkn": "748361",
+      "waehrung": "EUR",
+      "ruecknahmepreis": "55,61",
+      "ausgabepreis": "58,54",
+      "preisdatum": "2026-12-23",
+      "veraenderungZumVortagAbsolut": "0,00",
+      "veraenderungZumVortagProzent": "0,00",
+      "fehlt": false
+    },
+    {
+      "isin": "DE000DK2CDS0",
+      "name": "Deka-DividendenStrategie CF (A)",
+      "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE000DK2CDS0",
+      "wkn": "DK2CDS",
+      "waehrung": "EUR",
+      "ruecknahmepreis": "246,19",
+      "ausgabepreis": "255,42",
+      "preisdatum": "2026-12-23",
+      "veraenderungZumVortagAbsolut": "1,12",
+      "veraenderungZumVortagProzent": "0,46",
+      "fehlt": false
+    }
+  ]
+}
