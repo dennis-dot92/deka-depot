@@ -1,6 +1,6 @@
 {
   "quelle": "deka.de (offizielle hero-API)",
-  "abgerufenAm": "2026-12-28T16:44:16+00:00",
+  "abgerufenAm": "2026-12-28T17:40:41+00:00",
   "fonds": [
     {
       "isin": "LU0703711035",
@@ -8,11 +8,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=LU0703711035",
       "wkn": "DK1A48",
       "waehrung": "EUR",
-      "ruecknahmepreis": "117,77",
-      "ausgabepreis": "120,71",
-      "preisdatum": "2026-12-23",
-      "veraenderungZumVortagAbsolut": "-0,02",
-      "veraenderungZumVortagProzent": "-0,02",
+      "ruecknahmepreis": "117,76",
+      "ausgabepreis": "120,70",
+      "preisdatum": "2026-12-28",
+      "veraenderungZumVortagAbsolut": "-0,01",
+      "veraenderungZumVortagProzent": "-0,01",
       "fehlt": false
     },
     {
@@ -21,11 +21,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE000DK2CFT3",
       "wkn": "DK2CFT",
       "waehrung": "EUR",
-      "ruecknahmepreis": "295,55",
-      "ausgabepreis": "310,33",
-      "preisdatum": "2026-12-23",
-      "veraenderungZumVortagAbsolut": "0,34",
-      "veraenderungZumVortagProzent": "0,12",
+      "ruecknahmepreis": "296,36",
+      "ausgabepreis": "311,18",
+      "preisdatum": "2026-12-28",
+      "veraenderungZumVortagAbsolut": "0,81",
+      "veraenderungZumVortagProzent": "0,27",
       "fehlt": false
     },
     {
@@ -47,11 +47,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE000DK2CDS0",
       "wkn": "DK2CDS",
       "waehrung": "EUR",
-      "ruecknahmepreis": "246,19",
-      "ausgabepreis": "255,42",
-      "preisdatum": "2026-12-23",
-      "veraenderungZumVortagAbsolut": "1,12",
-      "veraenderungZumVortagProzent": "0,46",
+      "ruecknahmepreis": "248,76",
+      "ausgabepreis": "258,09",
+      "preisdatum": "2026-12-28",
+      "veraenderungZumVortagAbsolut": "2,57",
+      "veraenderungZumVortagProzent": "1,04",
       "fehlt": false
     }
   ]
