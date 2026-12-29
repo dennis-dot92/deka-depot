@@ -1,6 +1,6 @@
 {
   "quelle": "deka.de (offizielle hero-API)",
-  "abgerufenAm": "2026-12-29T16:42:10+00:00",
+  "abgerufenAm": "2026-12-29T17:39:18+00:00",
   "fonds": [
     {
       "isin": "LU0703711035",
@@ -34,11 +34,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE0007483612",
       "wkn": "748361",
       "waehrung": "EUR",
-      "ruecknahmepreis": "55,60",
-      "ausgabepreis": "58,52",
-      "preisdatum": "2026-12-28",
-      "veraenderungZumVortagAbsolut": "-0,01",
-      "veraenderungZumVortagProzent": "-0,02",
+      "ruecknahmepreis": "55,61",
+      "ausgabepreis": "58,54",
+      "preisdatum": "2026-12-29",
+      "veraenderungZumVortagAbsolut": "0,01",
+      "veraenderungZumVortagProzent": "0,02",
       "fehlt": false
     },
     {
