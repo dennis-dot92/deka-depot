@@ -1,6 +1,6 @@
 {
   "quelle": "deka.de (offizielle hero-API)",
-  "abgerufenAm": "2026-12-30T16:39:55+00:00",
+  "abgerufenAm": "2026-12-30T17:38:03+00:00",
   "fonds": [
     {
       "isin": "LU0703711035",
@@ -8,11 +8,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=LU0703711035",
       "wkn": "DK1A48",
       "waehrung": "EUR",
-      "ruecknahmepreis": "117,62",
-      "ausgabepreis": "120,56",
-      "preisdatum": "2026-12-29",
-      "veraenderungZumVortagAbsolut": "-0,14",
-      "veraenderungZumVortagProzent": "-0,12",
+      "ruecknahmepreis": "117,72",
+      "ausgabepreis": "120,66",
+      "preisdatum": "2026-12-30",
+      "veraenderungZumVortagAbsolut": "0,10",
+      "veraenderungZumVortagProzent": "0,09",
       "fehlt": false
     },
     {
@@ -21,11 +21,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE000DK2CFT3",
       "wkn": "DK2CFT",
       "waehrung": "EUR",
-      "ruecknahmepreis": "297,39",
-      "ausgabepreis": "312,26",
-      "preisdatum": "2026-12-29",
-      "veraenderungZumVortagAbsolut": "1,03",
-      "veraenderungZumVortagProzent": "0,35",
+      "ruecknahmepreis": "299,49",
+      "ausgabepreis": "314,46",
+      "preisdatum": "2026-12-30",
+      "veraenderungZumVortagAbsolut": "2,10",
+      "veraenderungZumVortagProzent": "0,71",
       "fehlt": false
     },
     {
@@ -36,9 +36,9 @@
       "waehrung": "EUR",
       "ruecknahmepreis": "55,61",
       "ausgabepreis": "58,54",
-      "preisdatum": "2026-12-29",
-      "veraenderungZumVortagAbsolut": "0,01",
-      "veraenderungZumVortagProzent": "0,02",
+      "preisdatum": "2026-12-30",
+      "veraenderungZumVortagAbsolut": "0,00",
+      "veraenderungZumVortagProzent": "0,00",
       "fehlt": false
     },
     {
@@ -47,11 +47,11 @@
       "url": "https://www.deka.de/privatkunden/fondsprofil?id=DE000DK2CDS0",
       "wkn": "DK2CDS",
       "waehrung": "EUR",
-      "ruecknahmepreis": "249,17",
-      "ausgabepreis": "258,51",
-      "preisdatum": "2026-12-29",
-      "veraenderungZumVortagAbsolut": "0,41",
-      "veraenderungZumVortagProzent": "0,16",
+      "ruecknahmepreis": "250,37",
+      "ausgabepreis": "259,76",
+      "preisdatum": "2026-12-30",
+      "veraenderungZumVortagAbsolut": "1,20",
+      "veraenderungZumVortagProzent": "0,48",
       "fehlt": false
     }
   ]
